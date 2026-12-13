@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1060" width="800" height="1060">
+  <rect width="800" height="1060" fill="#F4EDE2"/>
+  <rect x="48" y="48" width="704" height="964" fill="none" stroke="#9B6B43" stroke-width="1.2" opacity="0.45"/>
+  <circle cx="400" cy="390" r="230" fill="#E6D8C4"/>
+  <!-- Minimalist fluted ceramic vessel silhouette -->
+  <path d="M335 235 L465 235 L448 278 C520 345 550 475 510 615 C485 700 445 760 440 805 L360 805 C355 760 315 700 290 615 C250 475 280 345 352 278 Z" fill="#9B6B43"/>
+  <path d="M350 235 L450 235 L438 278 C495 345 516 475 485 615 C466 700 434 760 430 805 L395 805 C398 760 422 700 438 615 C462 475 445 345 398 278 Z" fill="#B98458" opacity="0.55"/>
+  <g stroke="#F6F1E8" stroke-width="1.4" opacity="0.45" fill="none">
+    <ellipse cx="400" cy="235" rx="65" ry="12"/>
+    <path d="M298 445 Q400 475 502 445"/>
+    <path d="M286 520 Q400 554 514 520"/>
+    <path d="M312 615 Q400 644 488 615"/>
+  </g>
+  <rect x="315" y="805" width="170" height="22" fill="#3C322A"/>
+  <text x="86" y="968" font-family="Georgia, serif" font-size="18" fill="#3C322A" letter-spacing="4">PLATE IV — CERAMIC PROFILE MONOGRAPH (3:4)</text>
+</svg>

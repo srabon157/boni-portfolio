@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 810" width="1080" height="810">
+  <rect width="1080" height="810" fill="#E8ECE6"/>
+  <circle cx="770" cy="210" r="140" fill="#D5DFD4"/>
+  <!-- Architectural colonnade elevation -->
+  <g fill="#4A5E54">
+    <rect x="140" y="190" width="800" height="26" rx="2"/>
+    <rect x="165" y="216" width="750" height="16" fill="#37483F"/>
+    <rect x="210" y="232" width="44" height="390"/>
+    <rect x="360" y="232" width="44" height="390"/>
+    <rect x="510" y="232" width="44" height="390"/>
+    <rect x="660" y="232" width="44" height="390"/>
+    <rect x="810" y="232" width="44" height="390"/>
+  </g>
+  <g stroke="#E8ECE6" stroke-width="1.2" opacity="0.45">
+    <line x1="224" y1="248" x2="224" y2="606"/><line x1="240" y1="248" x2="240" y2="606"/>
+    <line x1="374" y1="248" x2="374" y2="606"/><line x1="390" y1="248" x2="390" y2="606"/>
+    <line x1="524" y1="248" x2="524" y2="606"/><line x1="540" y1="248" x2="540" y2="606"/>
+    <line x1="674" y1="248" x2="674" y2="606"/><line x1="690" y1="248" x2="690" y2="606"/>
+    <line x1="824" y1="248" x2="824" y2="606"/><line x1="840" y1="248" x2="840" y2="606"/>
+  </g>
+  <rect x="115" y="622" width="850" height="28" fill="#2E3C35"/>
+  <rect x="90" y="650" width="900" height="24" fill="#1F2924"/>
+  <!-- Botanical conservation linework -->
+  <path d="M540 622 C545 520 605 465 695 430" fill="none" stroke="#9B6B43" stroke-width="2.5"/>
+  <ellipse cx="635" cy="482" rx="28" ry="12" transform="rotate(-28 635 482)" fill="#9B6B43" opacity="0.8"/>
+  <ellipse cx="595" cy="528" rx="24" ry="10" transform="rotate(-42 595 528)" fill="#7F5736" opacity="0.85"/>
+  <text x="90" y="745" font-family="Georgia, serif" font-size="18" fill="#2E3C35" letter-spacing="4">PLATE V — ECOLOGICAL MONUMENT PRESERVATION (4:3)</text>
+</svg>
