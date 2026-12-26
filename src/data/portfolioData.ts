@@ -83,84 +83,88 @@ export interface CreativeWork {
 
 export const NAV_ITEMS: NavItem[] = [
   { label: "Home", path: "/", index: "01", subtitle: "Editorial Introduction" },
-  { label: "About", path: "/about", index: "02", subtitle: "Biography & Approach" },
-  { label: "Education", path: "/education", index: "03", subtitle: "Academic Foundation" },
-  { label: "Research", path: "/research", index: "04", subtitle: "Heritage Inquiry" },
-  { label: "Leadership", path: "/leadership", index: "05", subtitle: "Organisations & Service" },
-  { label: "Achievements", path: "/achievements", index: "06", subtitle: "Distinctions & Honors" },
-  { label: "Creative", path: "/creative", index: "07", subtitle: "Visual Studies" },
-  { label: "Contact", path: "/contact", index: "08", subtitle: "Academic Correspondence" },
+  { label: "About", path: "/about", index: "02", subtitle: "Biography & Vision" },
+  { label: "Education", path: "/education", index: "03", subtitle: "Academic Background" },
+  { label: "Research", path: "/research", index: "04", subtitle: "Fieldwork & Surveys" },
+  { label: "Leadership", path: "/leadership", index: "05", subtitle: "Theatre & Initiatives" },
+  { label: "Achievements", path: "/achievements", index: "06", subtitle: "Awards & Recognition" },
+  { label: "Creative", path: "/creative", index: "07", subtitle: "Arts & Visual Studies" },
+  { label: "Contact", path: "/contact", index: "08", subtitle: "Correspondence" },
 ];
 
 export const PROFILE = {
   name: "Biva Akhter Boni",
   monogram: "B.A.B",
-  role: "Archaeology & Cultural Heritage Scholar",
+  role: "University Student · Emerging Researcher · Youth Leader · Social Entrepreneur",
   tagline:
-    "Reading material memory through landscape, historical architecture, ecological conservation, and riverine-maritime heritage.",
+    "Combining knowledge, creativity, leadership, and practical experience to contribute meaningfully to society.",
   heroSummary:
-    "An academic and creative portfolio dedicated to the study, documentation, and thoughtful preservation of cultural landscapes, built monuments, and human-environment histories.",
+    "Undergraduate student in the Department of Archaeology (55th Batch) at Jahangirnagar University, pursuing an interdisciplinary path connecting archaeology, cultural heritage, law, environmental research, and creative arts.",
   homePhoto: "/images/biva-home.jpg",
   homePhotoAlt: "Studio portrait of Biva Akhter Boni in a black blazer",
   aboutPhoto: "/images/biva-about.jpg",
   aboutPhotoAlt:
-    "Biva Akhter Boni standing on a green field with architectural heritage landmarks in the background",
-  location: "Bangladesh",
-  email: "biva.heritage@portfolio-inquiry.org",
-  aboutHeading: "Between Stratigraphy, Architecture & Living Heritage",
+    "Biva Akhter Boni sitting by the water in a red sari reading a book",
+  location: "Shaheed Felani Khatun Hall, Jahangirnagar University, Bangladesh",
+  email: "poddobibabyboni@gmail.com",
+  whatsapp: "+880 1748-003806",
+  whatsappUrl: "https://wa.me/8801748003806",
+  facebookUrl: "https://www.facebook.com/profile.php?id=61586922833971",
+  instagramUrl: "https://www.instagram.com/the_dramatic_boni/",
+  aboutHeading: "Between Archaeology, Law, Creativity & Living Heritage",
   aboutLead:
-    "Archaeology begins with careful observation—listening to the quiet dialogue between soil, stone, water, and the communities who carry memory across generations.",
+    "A person's identity should not be limited to a single academic discipline or professional title.",
   aboutParagraphs: [
-    "Biva Akhter Boni approaches Archaeology and Cultural Heritage as an interdisciplinary craft where empirical field methodology meets architectural sensitivity and environmental ethics. Rather than treating monuments and artifacts as isolated relics, her perspective traces how settlement patterns, sacred structures, waterways, and ecological cycles continually shape cultural identity.",
-    "Across academic coursework, collaborative conservation dialogues, and visual documentation studies, she examines both tangible heritage—from terracotta craftsmanship and masonry forms to riverine cultural corridors—and the intangible stewardship that keeps historic landscapes resilient against climatic and urban pressures.",
-    "Through editorial writing, structured heritage curation, and visual spatial studies, this portfolio brings together scholarly rigor with calm, contemporary visual storytelling."
+    "Biva Akhter Boni is a Bangladeshi university student, emerging researcher, youth leader, social entrepreneur, and multidisciplinary creative enthusiast. She is currently pursuing her undergraduate studies in the Department of Archaeology at Jahangirnagar University, belonging to the 55th Batch, residing at Shaheed Felani Khatun Hall.",
+    "With an academic foundation in Business Studies (SSC GPA 5.00, HSC GPA 4.83) and a growing interest in humanities and social sciences, her interests span archaeology, cultural heritage, environmental research, law, gender equality, human rights, sustainable development, theatre, photography, literature, and creative arts.",
+    "Her long-term vision is to establish a multidisciplinary career connecting archaeology, law, heritage conservation, and international research—while continuing her work in social development, environmental responsibility, and cultural preservation. Outside academics, she enjoys reading, writing, poetry, travelling to historical places and archaeological sites, cultural exhibitions, and heritage-inspired design."
   ],
   aboutPillars: [
     {
       code: "I",
-      title: "Stratigraphic Precision",
+      title: "Archaeology & Heritage",
       detail:
-        "Documenting spatial context, landscape evolution, and material typologies with disciplined archival clarity."
+        "Pursuing undergraduate studies in Archaeology at Jahangirnagar University (55th Batch), exploring historical places, cultural heritage, and archaeological landscapes."
     },
     {
       code: "II",
-      title: "Architectural Continuity",
+      title: "Law & Social Responsibility",
       detail:
-        "Studying structural proportions, masonry craft, and adaptive conservation for historic monuments."
+        "Long-term vision connecting archaeology, law, heritage conservation, gender equality, human rights, and sustainable development."
     },
     {
       code: "III",
-      title: "Ecological Stewardship",
+      title: "Environmental Fieldwork",
       detail:
-        "Bridging environmental conservation with heritage protection in deltaic and vulnerable landscapes."
+        "Practical exposure to industrial environmental surveys in the Buriganga & Turag river areas and the Bosila 40 Feet Khal initiative."
     },
     {
       code: "IV",
-      title: "Maritime & Riverine Memory",
+      title: "Creative & Performing Arts",
       detail:
-        "Investigating coastal routes, navigable rivers, and water-linked cultural exchange networks."
+        "Bringing together Kathak classical dance, theatre acting, filmmaking, videography, photography, and Bengali cultural expression."
     }
   ],
   aboutMilestones: [
     {
-      phase: "Foundation",
-      title: "Academic Commitment to Heritage",
-      note: "Focused humanities and historical inquiry into regional architecture, material craft, and South Asian cultural landscapes."
+      phase: "2023 · SSC",
+      title: "Mohammadpur Preparatory School and College",
+      note: "Completed Secondary School Certificate (English Version, Business Studies) with GPA 5.00."
     },
     {
-      phase: "Field & Theory",
-      title: "Archaeological Methodology & Documentation",
-      note: "Training in survey interpretation, typological analysis, artifact care ethics, and spatial conservation recording."
+      phase: "2025 · HSC",
+      title: "Birshreshtha Noor Mohammad Public College",
+      note: "Completed Higher Secondary Certificate (English Version, Business Studies / Commerce) with GPA 4.83."
     },
     {
-      phase: "Interdisciplinary",
-      title: "Environment, Architecture & Maritime Scope",
-      note: "Integrating environmental conservation awareness and riverine-maritime archaeology perspectives into heritage stewardship."
+      phase: "Turning Point",
+      title: "Admission to Jahangirnagar University",
+      note: "Transitioned from Business Studies to the Department of Archaeology (55th Batch), residing at Shaheed Felani Khatun Hall—a deeply meaningful personal and academic milestone."
     },
     {
       phase: "Present",
-      title: "Research Curation & Community Leadership",
-      note: "Advancing student leadership, public heritage literacy, and editorial visual documentation."
+      title: "Research, Leadership & Creative Expression",
+      note: "Engaging in environmental fieldwork, theatre, Kathak classical dance, photography, filmmaking, and youth leadership toward an international career in archaeology and law."
     }
   ]
 };
@@ -168,64 +172,65 @@ export const PROFILE = {
 export const EDUCATION_ITEMS: EducationEntry[] = [
   {
     id: "edu-honours",
-    level: "Undergraduate Track",
-    title: "Honours Studies in Archaeology & Cultural Heritage",
-    institution: "Department of Archaeology — Academic Profile",
-    period: "Academic Portfolio Track",
-    location: "Bangladesh",
+    level: "Undergraduate Education",
+    title: "Department of Archaeology — 55th Batch",
+    institution: "Jahangirnagar University",
+    period: "Current · Undergraduate Student",
+    location: "Shaheed Felani Khatun Hall, Bangladesh",
     focus: [
-      "Field Survey & Stratigraphy",
-      "Historical Architecture",
-      "Museum & Conservation Studies",
-      "Maritime & Riverine Archaeology"
+      "Archaeology",
+      "Cultural Heritage",
+      "Environmental Research",
+      "Law & Heritage Conservation"
     ],
     summary:
-      "Core scholarly preparation combining archaeological method and theory, South Asian architectural traditions, material culture analysis, and sustainable heritage management.",
+      "Biva's admission to Jahangirnagar University's Department of Archaeology (55th Batch) marked a significant turning point—reflecting her transition from Business Studies to humanities, historical inquiry, and archaeological knowledge.",
     highlights: [
-      "Comparative study of brick, terracotta, and stone architectural traditions across deltaic settlements.",
-      "Methodological grounding in non-invasive surface survey, typological classification, and site conservation ethics.",
-      "Research writing integrating historical topography with contemporary environmental risk assessment."
-    ]
-  },
-  {
-    id: "edu-field-methods",
-    level: "Specialized Training",
-    title: "Heritage Documentation & Conservation Practicum",
-    institution: "Curatorial & Field Methodology Seminars",
-    period: "Practicum Focus",
-    location: "Field & Studio Modules",
-    focus: [
-      "Architectural Elevation Reading",
-      "Condition Mapping",
-      "Archival Photography Ethics",
-      "Community Heritage Dialogue"
-    ],
-    summary:
-      "Structured seminar and workshop engagement centered on accurate visual recording, preventive conservation principles, and ethical stewardship of cultural landscapes.",
-    highlights: [
-      "Measured sketch literacy and proportional analysis of arches, domes, and terraced masonry.",
-      "Environmental monitoring concepts for moisture-sensitive alluvial heritage structures.",
-      "Digital archiving standards ensuring faithful, non-distorted documentation."
+      "Current Status: Undergraduate Student, 55th Batch.",
+      "Residential Hall: Shaheed Felani Khatun Hall, Jahangirnagar University.",
+      "Long-term vision connecting archaeology, law, heritage conservation, and international research."
     ]
   },
   {
     id: "edu-hsc",
-    level: "Higher Secondary",
-    title: "Higher Secondary Academic Qualification (Humanities)",
-    institution: "Academic Archive — Humanities Stream",
-    period: "Pre-University Foundation",
-    location: "Bangladesh",
+    level: "Higher Secondary Certificate (HSC)",
+    title: "Business Studies (Commerce) — GPA 4.83",
+    institution: "Birshreshtha Noor Mohammad Public College",
+    period: "2025",
+    location: "English Version, Bangladesh",
     focus: [
-      "World & Regional History",
-      "Cultural Geography",
-      "Civic & Social Thought",
-      "Editorial Composition"
+      "Business Studies (Commerce)",
+      "English Version",
+      "Analytical Foundation",
+      "Interdisciplinary Transition"
     ],
     summary:
-      "Formative interdisciplinary study establishing strong historical literacy, analytical writing, and spatial-geographic awareness prior to university specialization.",
+      "Completed Higher Secondary Certificate in 2025 with GPA 4.83, building an analytical foundation before choosing to pursue Archaeology at university.",
     highlights: [
-      "Developed primary-source reading habits and comparative historical essay writing.",
-      "Participated in cultural heritage awareness and literary presentation initiatives."
+      "Medium: English Version.",
+      "Group: Business Studies (Commerce).",
+      "Result: GPA 4.83."
+    ]
+  },
+  {
+    id: "edu-ssc",
+    level: "Secondary School Certificate (SSC)",
+    title: "Business Studies — GPA 5.00",
+    institution: "Mohammadpur Preparatory School and College",
+    period: "2023",
+    location: "English Version, Bangladesh",
+    focus: [
+      "Business Studies",
+      "English Version",
+      "Academic Excellence",
+      "Extracurricular Engagement"
+    ],
+    summary:
+      "Achieved GPA 5.00 in the Secondary School Certificate examination in 2023 under the English Version Business Studies group.",
+    highlights: [
+      "Medium: English Version.",
+      "Group: Business Studies.",
+      "Result: GPA 5.00."
     ]
   }
 ];
@@ -260,212 +265,206 @@ export const HERITAGE_3D_THEMES: {
   {
     mode: "conservation",
     label: "Environmental Conservation",
-    subtitle: "Alluvial Ecology & Site Care",
+    subtitle: "Waterbody & Field Ecology",
     caption:
-      "Organic contoured terraces expressing soil stabilization and ecological balance around monuments."
+      "Organic contoured terraces expressing environmental fieldwork, restoration, and ecological awareness."
   },
   {
     mode: "maritime",
-    label: "Maritime Archaeology",
-    subtitle: "Submerged & Riverine Memory",
+    label: "Riverine Fieldwork",
+    subtitle: "Buriganga & Turag Surveys",
     caption:
-      "Harmonic bathymetric wave planes honoring coastal exchange routes and underwater heritage."
+      "Harmonic wave planes symbolizing industrial environmental surveys along the Buriganga and Turag river areas."
   }
 ];
 
 export const RESEARCH_PROJECTS: ResearchProject[] = [
   {
-    id: "res-excavation",
-    mode: "excavation",
-    code: "RES-01",
-    pillar: "Archaeological Excavation",
-    title: "Alluvial Stratigraphy & Settlement Continuity Mapping",
-    methodology: "Surface Transect & Topographic Synthesis",
-    scope: "Landscape Archaeology",
-    summary:
-      "Investigating how shifting river channels and seasonal floodplains shape depositional preservation, surface artifact dispersal, and long-term habitation footprints.",
-    deliverables: [
-      "Stratigraphic horizon framework",
-      "Non-invasive survey documentation template",
-      "Landscape sensitivity notes"
-    ]
-  },
-  {
-    id: "res-architecture",
-    mode: "architecture",
-    code: "RES-02",
-    pillar: "Historical Architecture",
-    title: "Terracotta Ornamentation & Structural Masonry Resilience",
-    methodology: "Architectural Typology & Condition Survey",
-    scope: "Built Heritage",
-    summary:
-      "Examining load distribution, lime-surkhi mortar craft, and surface weathering across historic brick monuments in humid monsoon climates.",
-    deliverables: [
-      "Proportional arch & facade taxonomy",
-      "Deterioration factor matrix",
-      "Minimal-intervention preservation brief"
-    ]
-  },
-  {
-    id: "res-heritage",
-    mode: "heritage",
-    code: "RES-03",
-    pillar: "Cultural Heritage",
-    title: "Living Craft Traditions & Community Heritage Custody",
-    methodology: "Ethnoarchaeological Observation & Archival Curation",
-    scope: "Tangible & Intangible Heritage",
-    summary:
-      "Bridging museum classification with living artisan knowledge to document ceramic forms, regional motifs, and community stewardship practices.",
-    deliverables: [
-      "Ceramic form & motif lexicon",
-      "Community engagement rubric",
-      "Public exhibition narrative outline"
-    ]
-  },
-  {
-    id: "res-conservation",
-    mode: "conservation",
-    code: "RES-04",
-    pillar: "Environmental Conservation",
-    title: "Climate-Adaptive Conservation for Heritage Micro-Landscapes",
-    methodology: "Ecological Risk & Buffer-Zone Assessment",
-    scope: "Environmental Conservation",
-    summary:
-      "Evaluating vegetation balance, drainage buffers, and soil salinity around heritage precincts to support non-destructive environmental protection.",
-    deliverables: [
-      "Botanical-structural buffer guidelines",
-      "Monsoon drainage risk checklist",
-      "Sustainable visitor pathway plan"
-    ]
-  },
-  {
-    id: "res-maritime",
+    id: "res-buriganga-turag",
     mode: "maritime",
-    code: "RES-05",
-    pillar: "Maritime Archaeology",
-    title: "Estuarine Corridors, Port Memory & Maritime Heritage",
-    methodology: "Hydrographic Historical Mapping & Trade Synthesis",
-    scope: "Maritime & Riverine Archaeology",
+    code: "RES-01",
+    pillar: "Environmental Research & Survey",
+    title: "Industrial Environmental Survey — Buriganga & Turag River Areas",
+    methodology: "Primary Data Collection & Field Coordination",
+    scope: "Industrial Water & Pollution Assessment",
     summary:
-      "Tracing historical connections between inland river networks, coastal anchorages, boat-building traditions, and inter-regional cultural exchange.",
+      "Participated in industrial environmental survey activities concerning industrial water consumption, wastewater management, liquid waste, and pollution in the Buriganga and Turag river areas, including team leadership responsibilities during field-based activities.",
     deliverables: [
-      "Riverine-coastal corridor study",
-      "Submerged heritage awareness notes",
-      "Maritime archival bibliography"
+      "Water consumption surveys & industrial data collection",
+      "Industrial wastewater documentation & liquid waste assessments",
+      "Field coordination, team management & reporting"
+    ]
+  },
+  {
+    id: "res-bosila",
+    mode: "conservation",
+    code: "RES-02",
+    pillar: "Environmental Fieldwork",
+    title: "Bosila 40 Feet Khal Initiative",
+    methodology: "Community Engagement & Environmental Observation",
+    scope: "Waterbody Cleaning & Restoration",
+    summary:
+      "Participated in environmental activities concerning waterbody cleaning, restoration, and environmental awareness, including the Bosila 40 Feet Khal initiative. Interested in connecting environmental fieldwork with archaeological research, material analysis, and laboratory investigation.",
+    deliverables: [
+      "Waterbody cleaning & restoration participation",
+      "Environmental awareness & community engagement",
+      "Exploring links to material analysis & lab investigation"
+    ]
+  },
+  {
+    id: "res-competencies",
+    mode: "excavation",
+    code: "RES-03",
+    pillar: "Research & Fieldwork Competencies",
+    title: "Survey Administration, Documentation & Reporting",
+    methodology: "Structured Field Methodology & Communication",
+    scope: "Core Fieldwork Skills",
+    summary:
+      "Developed practical competencies spanning primary data collection, survey administration, field coordination, research documentation, community engagement, environmental observation, team supervision, report preparation, and research communication.",
+    deliverables: [
+      "Primary data collection & survey administration",
+      "Team supervision & communication with industrial representatives",
+      "Report preparation & research communication"
+    ]
+  },
+  {
+    id: "res-heritage-visual",
+    mode: "heritage",
+    code: "RES-04",
+    pillar: "Cultural Heritage Documentation",
+    title: "Visual Documentation of Heritage & Archaeological Landscapes",
+    methodology: "Documentary Photography, Filmmaking & Videography",
+    scope: "Tangible Heritage & Everyday Life",
+    summary:
+      "Applying photography, filmmaking, and videography to document cultural heritage, historical places, archaeological landscapes, people, and everyday life—bringing together traditional art forms and contemporary visual communication.",
+    deliverables: [
+      "Portrait, documentary & cultural heritage photography",
+      "Event photography & visual documentation",
+      "Short film production & visual storytelling"
     ]
   }
 ];
 
 export const LEADERSHIP_ROLES: LeadershipEntry[] = [
   {
-    id: "lead-heritage-forum",
-    role: "Cultural Heritage & Field Study Coordinator",
-    scope: "Academic Peer Collective",
-    period: "Leadership Tenure",
+    id: "lead-field-survey",
+    role: "Field Coordinator & Team Lead",
+    scope: "Buriganga & Turag River Environmental Surveys",
+    period: "Field-Based Leadership",
     summary:
-      "Coordinating interdisciplinary study circles, heritage site reading groups, and collaborative presentation workshops for fellow students of history and archaeology.",
+      "Undertook team leadership and field coordination responsibilities during industrial environmental surveys covering water consumption, wastewater management, liquid waste, and pollution.",
     initiatives: [
-      "Organized seminar discussions connecting architectural preservation with ecological conservation.",
-      "Facilitated peer archival-reading sessions on field ethics and museum curation.",
-      "Mentored junior participants in structured academic presentation and visual documentation."
+      "Coordinated field activities and supervised team members on site.",
+      "Communicated directly with industrial representatives during data collection.",
+      "Supported research documentation, observation, and report preparation."
     ]
   },
   {
-    id: "lead-conservation-drive",
-    role: "Environmental & Heritage Awareness Lead",
-    scope: "Community Outreach Initiative",
-    period: "Ongoing Stewardship",
+    id: "lead-theatre",
+    role: "Theatre Actor & Performing Arts Practitioner",
+    scope: "Stage Performance & Dramatic Storytelling",
+    period: "Cultural Engagement",
     summary:
-      "Leading awareness campaigns that connect local environmental stewardship—tree planting, plastic-free monument zones, and water-body care—with cultural heritage pride.",
+      "Active in theatre acting, stage performance, dramatic storytelling, and character development through prominent cultural and university theatre platforms.",
     initiatives: [
-      "Designed student-friendly field briefs on low-impact heritage site visits.",
-      "Coordinated cross-campus dialogues linking biodiversity conservation and historic precincts.",
-      "Produced bilingual visual educational notes for public heritage literacy."
+      "Engaged with Bangladesh Shilpakala Academy.",
+      "Active with Jahangirnagar University Theatre.",
+      "Performed and participated with Palakar Theatre."
     ]
   },
   {
-    id: "lead-editorial",
-    role: "Editorial & Visual Documentation Curator",
-    scope: "Publication & Exhibition Desk",
-    period: "Editorial Service",
+    id: "lead-social-env",
+    role: "Youth Leader & Social Entrepreneur",
+    scope: "Environmental & Social Initiatives",
+    period: "Ongoing Commitment",
     summary:
-      "Shaping clean visual narratives, exhibition captions, and scholarly layout standards for departmental displays and student research showcases.",
+      "Passionate about social development, gender equality, human rights, sustainable development, and environmental responsibility—combining initiative with practical community engagement.",
     initiatives: [
-      "Curated thematic visual boards balancing authentic photography and architectural diagrams.",
-      "Reviewed clarity and factual precision across collaborative heritage dossiers."
+      "Participated in the Bosila 40 Feet Khal waterbody cleaning and restoration initiative.",
+      "Promotes environmental awareness and cultural heritage preservation.",
+      "Dedicated to creating meaningful opportunities and positive social change."
     ]
   }
 ];
 
 export const ORGANISATION_PROFILES: OrganisationProfile[] = [
   {
-    id: "org-arch-society",
-    name: "Archaeology & Heritage Study Circle",
-    shortCode: "AHSC",
-    domain: "Scholarly Dialogue & Field Literacy",
-    standing: "Active Member & Coordinator",
+    id: "org-shilpakala",
+    name: "Bangladesh Shilpakala Academy",
+    shortCode: "BSA",
+    domain: "Theatre & Performing Arts",
+    standing: "Theatre & Cultural Engagement",
     description:
-      "A student-led academic platform fostering critical readings in archaeological theory, South Asian architectural history, and ethical preservation practice.",
-    focusAreas: ["Stratigraphy Seminars", "Monument Walks", "Peer Research Reviews"]
+      "Engagement with theatre and performing arts, stage performance, dramatic storytelling, and cultural activities.",
+    focusAreas: ["Theatre Acting", "Stage Performance", "Cultural Expression"]
   },
   {
-    id: "org-eco-heritage",
-    name: "Green Heritage & Conservation Collective",
-    shortCode: "GHCC",
-    domain: "Environmental & Cultural Stewardship",
-    standing: "Conservation Outreach Lead",
+    id: "org-ju-theatre",
+    name: "Jahangirnagar University Theatre",
+    shortCode: "JUT",
+    domain: "University Theatre",
+    standing: "Theatre & Performing Arts",
     description:
-      "An initiative bridging environmental conservation with monument care—advocating climate-resilient buffers around historic green spaces and waterways.",
-    focusAreas: ["Alluvial Ecology", "Heritage Precinct Care", "Youth Advocacy"]
+      "Participation in university theatre, character development, dramatic storytelling, and creative campus productions.",
+    focusAreas: ["Dramatic Storytelling", "Character Development", "Stage Presentation"]
   },
   {
-    id: "org-maritime-desk",
-    name: "Riverine & Maritime Heritage Forum",
-    shortCode: "RMHF",
-    domain: "Coastal & Riverine Studies",
-    standing: "Research Contributor",
+    id: "org-palakar",
+    name: "Palakar Theatre",
+    shortCode: "PT",
+    domain: "Theatre & Creative Arts",
+    standing: "Theatre & Performing Arts",
     description:
-      "A collaborative reading and documentation group dedicated to Bangladesh's riverine trade history, traditional watercraft, and maritime cultural heritage.",
-    focusAreas: ["Coastal Networks", "Waterway History", "Archival Cartography"]
+      "Engagement with theatre and performing arts, bringing together traditional Bengali cultural elements and contemporary expression.",
+    focusAreas: ["Acting", "Performing Arts", "Creative Collaboration"]
   }
 ];
 
 export const ACHIEVEMENTS_ITEMS: AchievementEntry[] = [
   {
-    id: "ach-1",
-    category: "Academic Distinction",
-    year: "Scholarly Record",
-    title: "Commendation in Heritage & Archaeological Research Writing",
-    context: "Departmental Seminar & Methodology Review",
+    id: "ach-taekwondo",
+    category: "Taekwondo & Martial Arts",
+    year: "International",
+    title: "International Gold Medal in Taekwondo (at age 14)",
+    context: "Blue/Green Belt · District, Upazila & National Club Tournaments",
     description:
-      "Recognized for clear methodological synthesis linking landscape context, historical architecture documentation, and non-invasive preservation ethics."
+      "Awarded an International Gold Medal in Taekwondo at the age of 14, along with Gold and Silver Medals across various district-level, upazila-level, national club, and tournament competitions."
   },
   {
-    id: "ach-2",
-    category: "Symposium & Presentation",
-    year: "Academic Forum",
-    title: "Featured Presenter on Sustainable Monument Conservation",
-    context: "Interdisciplinary Heritage Colloquium",
+    id: "ach-debate",
+    category: "Debate & Public Speaking",
+    year: "Multiple First Prizes",
+    title: "First Prize in Multiple Debate & Public Speaking Competitions",
+    context: "Academic & Extracurricular Speaking Events",
     description:
-      "Presented an analytical visual framework addressing monsoon moisture, ecological buffering, and community-guided stewardship of historic structures."
+      "Earned First Prize in multiple debate and public speaking competitions, recognized for debating, communication, presentation, and oratory skills."
   },
   {
-    id: "ach-3",
-    category: "Leadership & Service",
-    year: "Community Impact",
-    title: "Recognition for Student Heritage Outreach & Curation",
-    context: "Campus Cultural & Conservation Drives",
+    id: "ach-photography",
+    category: "Photography & Creative Competitions",
+    year: "BNPMC · Multiple Prizes",
+    title: "First Prize — BNPMC Photography Competition",
+    context: "First, Second & Third Prizes in Multiple Competitions",
     description:
-      "Honored for organizing collaborative heritage awareness exhibitions, guided architectural reading sessions, and eco-heritage volunteer coordination."
+      "Won First, Second, and Third Prizes across multiple photography competitions, recognized for creative photography, visual composition, and artistic expression."
   },
   {
-    id: "ach-4",
-    category: "Creative & Visual",
-    year: "Editorial Portfolio",
-    title: "Selected Visual Studies in Architectural & Ceramic Form",
-    context: "Curatorial Visual Showcase",
+    id: "ach-academic",
+    category: "Academic & Institutional Achievements",
+    year: "2023 – Present",
+    title: "SSC GPA 5.00, HSC GPA 4.83 & Jahangirnagar University Admission",
+    context: "Department of Archaeology, 55th Batch",
     description:
-      "Selected for minimalist editorial visual plates illustrating structural proportion, stratigraphic depth, and maritime contour aesthetics."
+      "Achieved GPA 5.00 in SSC (2023), GPA 4.83 in HSC (2025), and gained admission to Jahangirnagar University's Department of Archaeology (55th Batch)."
+  },
+  {
+    id: "ach-dance-theatre",
+    category: "Performing Arts",
+    year: "Ongoing",
+    title: "Kathak Classical Dance & Theatre Performance",
+    context: "Bangladesh Shilpakala Academy · JU Theatre · Palakar Theatre",
+    description:
+      "Training and experience in Kathak classical dance alongside theatre acting and stage performance, reflecting deep commitment to artistic expression and cultural identity."
   }
 ];
 
@@ -494,7 +493,7 @@ export const CREATIVE_GALLERY: CreativeWork[] = [
     year: "Study II",
     description:
       "Landscape visual study translating sedimentary depth, datum gridlines, and radial survey bearings into calm editorial geometry.",
-    studyNote: "Conceptual visual essay inspired by stratigraphic survey grids — not field excavation data."
+    studyNote: "Conceptual visual essay inspired by stratigraphic survey grids."
   },
   {
     id: "work-maritime",

@@ -95,9 +95,6 @@ export const Navbar: React.FC = () => {
                         : "text-muted group-hover:text-obsidian"
                     }`}
                   >
-                    <span className="font-mono text-[10px] text-terracotta/75">
-                      {item.index}
-                    </span>
                     <span>{item.label}</span>
                   </span>
 
@@ -212,18 +209,13 @@ export const Navbar: React.FC = () => {
                             : "border-terracotta/20 bg-[#EFE8DC]/75 text-obsidian hover:border-terracotta/50 hover:bg-[#EAE1D2]"
                         }`}
                       >
-                        <div className="flex items-baseline gap-4">
-                          <span className="font-mono text-xs font-medium text-terracotta">
-                            {item.index}
+                        <div>
+                          <span className="block font-serif text-2xl font-semibold text-obsidian">
+                            {item.label}
                           </span>
-                          <div>
-                            <span className="block font-serif text-2xl font-semibold text-obsidian">
-                              {item.label}
-                            </span>
-                            <span className="block text-xs text-ink">
-                              {item.subtitle}
-                            </span>
-                          </div>
+                          <span className="block text-xs text-ink">
+                            {item.subtitle}
+                          </span>
                         </div>
                         <ArrowUpRight className="h-4 w-4 text-terracotta" />
                       </Link>
