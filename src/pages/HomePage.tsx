@@ -120,7 +120,7 @@ export const HomePage: React.FC = () => {
           className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-r from-[#F6F1E8]/95 via-[#F6F1E8]/80 to-[#F6F1E8]/30 lg:via-[#F6F1E8]/75"
         />
 
-        <div className="relative z-10 mx-auto grid min-h-[calc(100vh-5rem)] max-w-7xl items-center gap-12 px-6 py-12 lg:grid-cols-12 lg:px-10 lg:py-16">
+        <div className="relative z-10 mx-auto grid min-h-[calc(100vh-5rem)] max-w-7xl items-center gap-10 px-4 py-10 sm:gap-12 sm:px-6 sm:py-12 lg:grid-cols-12 lg:px-10 lg:py-16">
           {/* Left: Editorial Typography & CTAs */}
           <div className="lg:col-span-7">
             <motion.div
@@ -136,7 +136,7 @@ export const HomePage: React.FC = () => {
             </motion.div>
 
             {/* Staggered Name Entrance */}
-            <h1 className="text-depth-editorial mt-7 font-serif text-5xl font-semibold leading-[1.02] tracking-tight text-obsidian sm:text-6xl lg:text-[4.6rem]">
+            <h1 className="text-depth-editorial mt-7 font-serif text-4xl font-semibold leading-[1.06] tracking-tight text-obsidian sm:text-6xl sm:leading-[1.02] lg:text-[4.6rem]">
               {nameParts.map((word, idx) => (
                 <span key={word} className="mr-3 inline-block overflow-hidden align-bottom">
                   <motion.span

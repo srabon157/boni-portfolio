@@ -65,7 +65,7 @@ export const AboutPage: React.FC = () => {
       />
 
       {/* Explicit Layout: Photo on the LEFT side, Narrative Text on the RIGHT side */}
-      <section className="mx-auto mt-14 max-w-7xl px-6 lg:px-10">
+      <section className="mx-auto mt-10 max-w-7xl px-4 sm:mt-14 sm:px-6 lg:px-10">
         <div className="grid items-start gap-12 lg:grid-cols-12 lg:gap-14">
           {/* LEFT SIDE: Second Uploaded Photo */}
           <div ref={photoWrapRef} className="lg:col-span-5">

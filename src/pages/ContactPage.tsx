@@ -67,12 +67,12 @@ export const ContactPage: React.FC = () => {
         description="Open to scholarly dialogue, research collaboration, cultural heritage documentation initiatives, and interdisciplinary conversations."
       />
 
-      <section className="mx-auto mt-14 max-w-7xl px-6 lg:px-10">
-        <div className="grid gap-10 lg:grid-cols-12">
+      <section className="mx-auto mt-10 max-w-7xl px-4 sm:mt-14 sm:px-6 lg:px-10">
+        <div className="grid gap-8 sm:gap-10 lg:grid-cols-12">
           {/* Left Column: Direct Details & Pathways */}
-          <div className="space-y-6 lg:col-span-5">
+          <div className="min-w-0 space-y-6 lg:col-span-5">
             <Reveal>
-              <TiltCard3D className="rounded-3xl border border-terracotta/25 bg-[#EFE8DC]/85 p-7">
+              <TiltCard3D className="rounded-3xl border border-terracotta/25 bg-[#EFE8DC]/85 p-5 sm:p-7">
                 <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-terracotta">
                   Direct Correspondence
                 </span>
@@ -82,8 +82,8 @@ export const ContactPage: React.FC = () => {
                 <p className="mt-1 text-sm text-muted">{PROFILE.role}</p>
 
                 <div className="mt-6 space-y-4 border-t border-terracotta/15 pt-5">
-                  <div className="flex items-center justify-between gap-3 rounded-2xl border border-terracotta/20 bg-[#F6F1E8] px-4 py-3">
-                    <div className="flex items-center gap-3 overflow-hidden">
+                  <div className="flex flex-wrap items-center justify-between gap-2.5 rounded-2xl border border-terracotta/20 bg-[#F6F1E8] px-3.5 py-3 sm:flex-nowrap sm:gap-3 sm:px-4">
+                    <div className="flex min-w-0 flex-1 items-center gap-2.5 sm:gap-3">
                       <Mail className="h-4 w-4 shrink-0 text-terracotta" />
                       <span className="truncate text-sm font-medium text-obsidian">
                         {PROFILE.email}
@@ -204,9 +204,9 @@ export const ContactPage: React.FC = () => {
           </div>
 
           {/* Right Column: Interactive Correspondence Form */}
-          <div className="lg:col-span-7">
+          <div className="min-w-0 lg:col-span-7">
             <Reveal delay={0.08}>
-              <div className="rounded-3xl border border-terracotta/25 bg-[#F6F1E8] p-7 shadow-card sm:p-10">
+              <div className="rounded-3xl border border-terracotta/25 bg-[#F6F1E8] p-5 shadow-card sm:p-10">
                 {submitted ? (
                   <motion.div
                     initial={

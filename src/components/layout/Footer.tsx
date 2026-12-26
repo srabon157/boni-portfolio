@@ -80,9 +80,7 @@ export const Footer: React.FC = () => {
               {PROFILE.name}
             </h2>
             <p className="mt-3 max-w-md text-sm leading-relaxed text-parchment/70">
-              {PROFILE.role} — Dedicated to thoughtful research in archaeological
-              excavation, historical architecture, cultural heritage,
-              environmental conservation, and maritime memory.
+              {PROFILE.heroSummary}
             </p>
           </div>
 
@@ -98,9 +96,6 @@ export const Footer: React.FC = () => {
                   to={item.path}
                   className="group flex items-center gap-2 text-sm text-parchment/75 transition-colors duration-200 hover:text-parchment"
                 >
-                  <span className="font-mono text-[10px] text-bronze/75 transition-transform duration-200 group-hover:translate-x-0.5">
-                    {item.index}
-                  </span>
                   <span className="relative">
                     {item.label}
                     <span className="absolute -bottom-0.5 left-0 h-[1px] w-full origin-left scale-x-0 bg-bronze transition-transform duration-300 group-hover:scale-x-100" />
